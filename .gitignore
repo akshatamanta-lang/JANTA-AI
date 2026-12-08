@@ -1,0 +1,71 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+dist-ssr/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Databases and backups
+*.sql
+*.dump
+*.bak
+*.sqlite
+*.db
+backups/
+
+# Local documents and generated data
+data/
+documents/
+uploads/
+backend/uploads/
+backend/documents/
+scratch/
+chrome_test_profile/
+
+# Research - held back for publication review
+research/
+
+# Duplicate submission package
+stage4_7_submission/
+stage4_7_submission.zip
+
+# Internal audit and migration artifacts
+phase4_stage4_*.md
+stage4_7_*.md
+stage4_7_*.json
+stage4_7_*.sql
+stage4_7_*.py
+stage4_7_*.patch
+
+# Accidental root-level files
+/19
+/package-lock.json
+
+# Internal administrative and migration scripts
+scripts/
+
+# Private documents and archive files
+*.pdf
+*.zip
